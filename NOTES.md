@@ -1,0 +1,5 @@
+﻿- Track: Backend only (search helper + GET /jobs API).
+- Broke: normalize_city missed case-insensitive aliases, min_years took max years, dedupe ignored case/tracking params.
+- Changed: fixed jobfeed/feed.py so tests pass; added search() and GET /jobs in app.py.
+- Threw away: extra frontend work and external database setup to stay focused on backend.
+- Honest limits: live cloud deployment not completed; verified locally with pytest and uvicorn.
